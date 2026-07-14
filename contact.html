@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Crestora Thornfield Manor – premium gardening authority. Reach our editorial team, ask questions, or share your garden story." />
+  <title>Contact · Crestora Thornfield Manor</title>
+
+  <!-- Fonts & minimal reset -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ----- UNIQUE DESIGN SYSTEM: Crestora Thornfield Manor (contact page) ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #faf7f2;
+      color: #1e2b2b;
+      font-family: 'Inter', sans-serif;
+      font-weight: 400;
+      line-height: 1.7;
+      letter-spacing: 0.01em;
+      padding: 0 1.5rem;
+    }
+
+    .container {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    /* typography – editorial */
+    h1, h2, h3, h4, .logo, .nav-link, .hero-subhead {
+      font-family: 'Libre Baskerville', serif;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+
+    h1 {
+      font-size: 3.2rem;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      margin-top: 2.8rem;
+      margin-bottom: 1.2rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      border-bottom: 1px solid #ddd8cf;
+      padding-bottom: 0.4rem;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-top: 2rem;
+      margin-bottom: 0.8rem;
+    }
+
+    p {
+      margin-bottom: 1.25rem;
+      max-width: 75ch;
+    }
+
+    a {
+      color: #2a5e4b;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    a:hover {
+      color: #1a3d30;
+    }
+
+    /* header & nav */
+    .site-header {
+      padding: 2rem 0 1.5rem;
+      border-bottom: 1px solid #e3ddd3;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #1e3b33;
+    }
+    .logo span {
+      font-weight: 300;
+      color: #6e7d72;
+      font-size: 0.9rem;
+      margin-left: 0.5rem;
+      letter-spacing: 0.1em;
+      font-family: 'Inter', sans-serif;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      list-style: none;
+    }
+    .nav-links a {
+      color: #1e2b2b;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 0.3rem;
+    }
+    .nav-links a:hover {
+      border-bottom-color: #2a5e4b;
+      color: #1a3d30;
+    }
+
+    /* hero – contact specific */
+    .contact-hero {
+      padding: 2.5rem 0 1.5rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    .contact-hero h1 {
+      font-size: 3.2rem;
+      margin-bottom: 0.5rem;
+    }
+    .contact-hero .sub {
+      font-size: 1.3rem;
+      font-weight: 300;
+      color: #3b4f47;
+      font-family: 'Libre Baskerville', serif;
+      font-style: italic;
+      margin-bottom: 1.2rem;
+    }
+    .contact-hero p {
+      font-size: 1.1rem;
+      color: #2d3d38;
+    }
+    .contact-hero .hero-image {
+      background: #d8d2c6;
+      height: 200px;
+      border-radius: 24px;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120"><rect width="120" height="120" fill="%23b7b0a1"/><circle cx="60" cy="45" r="20" fill="%236d7d6d"/><path d="M20 90 L45 70 L60 82 L85 60 L100 80 L75 100 L40 105 L20 90" fill="%23958978" opacity="0.4"/></svg>');
+      background-size: cover;
+      background-blend-mode: overlay;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.04);
+    }
+
+    /* contact form + info */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin: 2rem 0 2.5rem;
+    }
+
+    .form-card {
+      background: #fffffffa;
+      padding: 2rem 2.2rem;
+      border-radius: 28px;
+      border: 1px solid #ece7df;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.02);
+    }
+    .form-card h3 {
+      font-family: 'Libre Baskerville', serif;
+      margin-top: 0;
+      font-weight: 600;
+      font-size: 1.6rem;
+    }
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+    .form-group label {
+      display: block;
+      font-weight: 500;
+      font-size: 0.9rem;
+      margin-bottom: 0.3rem;
+      color: #1e2b2b;
+    }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 0.8rem 1.2rem;
+      border-radius: 40px;
+      border: 1px solid #ddd6cb;
+      background: #faf7f2;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      transition: border 0.2s;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: #2a5e4b;
+      background: #ffffff;
+    }
+    .form-group textarea {
+      border-radius: 24px;
+      min-height: 130px;
+      resize: vertical;
+    }
+    .btn-submit {
+      background: #1e3b33;
+      color: #f2efe8;
+      border: none;
+      padding: 0.9rem 2.8rem;
+      border-radius: 60px;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.2s;
+      letter-spacing: 0.02em;
+    }
+    .btn-submit:hover {
+      background: #12312a;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+    }
+    .info-block {
+      background: #f3efe9;
+      padding: 1.8rem 2rem;
+      border-radius: 24px;
+    }
+    .info-block h4 {
+      font-family: 'Libre Baskerville', serif;
+      font-weight: 600;
+      font-size: 1.2rem;
+      margin-bottom: 0.3rem;
+    }
+    .info-block p {
+      margin-bottom: 0.2rem;
+    }
+    .info-block .detail {
+      font-weight: 500;
+      color: #1e3b33;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin-top: 0.5rem;
+    }
+    .social-links a {
+      background: #e9e3da;
+      padding: 0.3rem 1.2rem;
+      border-radius: 40px;
+      font-weight: 500;
+      font-size: 0.9rem;
+      transition: 0.15s;
+      border: 1px solid transparent;
+    }
+    .social-links a:hover {
+      background: #d4ccc0;
+      border-color: #b0a697;
+    }
+
+    /* FAQ mini */
+    .faq-section {
+      margin: 3rem 0 2rem;
+    }
+    .faq-item {
+      border-bottom: 1px solid #ddd6cb;
+      padding: 1.2rem 0;
+    }
+    .faq-item h4 {
+      font-family: 'Libre Baskerville', serif;
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+    .faq-item p {
+      margin-bottom: 0.2rem;
+      color: #33443d;
+    }
+
+    /* newsletter */
+    .newsletter {
+      background: #1e2b2b;
+      color: #f2efe8;
+      padding: 2.5rem 2.5rem;
+      border-radius: 40px;
+      margin: 3.5rem 0 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .newsletter h3 {
+      font-family: 'Libre Baskerville', serif;
+      font-weight: 600;
+      font-size: 1.6rem;
+      margin: 0;
+    }
+    .newsletter p {
+      max-width: 400px;
+      margin: 0.2rem 0 0;
+      color: #c6d0c9;
+    }
+    .news-input {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+    .news-input input {
+      padding: 0.8rem 1.5rem;
+      border-radius: 60px;
+      border: none;
+      background: #f2efe8;
+      color: #1e2b2b;
+      min-width: 220px;
+      font-size: 0.95rem;
+    }
+    .news-input button {
+      background: #c6b8a6;
+      border: none;
+      padding: 0.8rem 2rem;
+      border-radius: 60px;
+      font-weight: 600;
+      color: #1e2b2b;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .news-input button:hover {
+      background: #b3a390;
+    }
+
+    /* footer */
+    .footer {
+      border-top: 1px solid #ddd6cb;
+      padding: 2.5rem 0 2rem;
+      margin-top: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      color: #3b4f47;
+    }
+    .footer a {
+      color: #1e3b33;
+    }
+
+    /* responsive */
+    @media (max-width: 900px) {
+      .contact-hero { grid-template-columns: 1fr; gap: 1.5rem; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .site-header { flex-direction: column; align-items: start; gap: 1rem; }
+      .nav-links { flex-wrap: wrap; gap: 1.2rem; }
+      h1 { font-size: 2.6rem; }
+      .newsletter { flex-direction: column; align-items: start; gap: 1.5rem; }
+    }
+    @media (max-width: 600px) {
+      body { padding: 0 0.8rem; }
+      .container { padding: 0 0.2rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- header (same as original, with active contact) -->
+  <header class="site-header">
+    <div class="logo">Crestora<span>Thornfield Manor</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" style="border-bottom-color:#2a5e4b; color:#1a3d30;">Contact</a></li>
+      <li><a href="terms.html">Terms Of Privacy</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="cookies.html">Cookies Policy</a></li>
+    </ul>
+  </header>
+
+  <!-- contact hero -->
+  <section class="contact-hero">
+    <div>
+      <h1>Let’s cultivate a conversation</h1>
+      <div class="sub">We reply within 24 hours — usually faster</div>
+      <p>Whether you have a question about soil biology, want to suggest a topic, or simply wish to share your garden story, we’d love to hear from you. Crestora Thornfield Manor is built on community and curiosity.</p>
+      <div style="margin-top: 1.2rem; display: flex; gap: 1.2rem; flex-wrap: wrap;">
+        <span style="background:#eae4da; padding:0.3rem 1.2rem; border-radius:40px; font-size:0.9rem;">✉️ response within 24h</span>
+        <span style="background:#eae4da; padding:0.3rem 1.2rem; border-radius:40px; font-size:0.9rem;">🌱 expert team</span>
+      </div>
+    </div>
+    <div class="hero-image" aria-label="Manor gardens contact illustration"></div>
+  </section>
+
+  <!-- contact form + info -->
+  <div class="contact-grid">
+    <!-- form -->
+    <div class="form-card">
+      <h3>Send a message</h3>
+      <p style="margin-bottom: 1.5rem; font-size:0.95rem; color:#2d3d38;">We read every note. For garden questions, include as much detail as you can.</p>
+      <form>
+        <div class="form-group">
+          <label for="name">Full name</label>
+          <input type="text" id="name" placeholder="e.g. Elara Green" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input type="email" id="email" placeholder="you@example.com" />
+        </div>
+        <div class="form-group">
+          <label for="topic">Topic</label>
+          <select id="topic">
+            <option>General inquiry</option>
+            <option>Gardening question</option>
+            <option>Article suggestion</option>
+            <option>Collaboration / press</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Tell us about your garden, your question, or your idea…"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send →</button>
+      </form>
+    </div>
+
+    <!-- contact info & details -->
+    <div class="contact-info">
+      <div class="info-block">
+        <h4>📍 The Manor</h4>
+        <p><span class="detail">Address:</span> Thornfield Lane, Crestora Valley, CV7 9HG</p>
+        <p><span class="detail">Phone:</span> +44 20 7946 0183 (weekdays 9am–5pm GMT)</p>
+        <p><span class="detail">Email:</span> <a href="mailto:hello@crestoramanor.garden">hello@crestoramanor.garden</a></p>
+      </div>
+
+      <div class="info-block">
+        <h4>📬 Editorial & submissions</h4>
+        <p>For pitches, article queries, or to submit a guest essay, please use the form or write directly to <a href="mailto:editors@crestoramanor.garden">editors@crestoramanor.garden</a>.</p>
+        <p style="font-size:0.9rem; color:#3b4f47;">We respond to all submissions within 5 business days.</p>
+      </div>
+
+      <div class="info-block">
+        <h4>🌿 Connect with us</h4>
+        <div class="social-links">
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+          <a href="#">YouTube</a>
+          <a href="#">RSS</a>
+        </div>
+        <p style="margin-top:0.6rem; font-size:0.9rem;">Follow for daily wisdom and behind‑the‑scenes from the garden.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ – contact related -->
+  <section class="faq-section">
+    <h2 style="border-bottom-color:#ddd8cf;">❓ Quick answers</h2>
+    <div class="faq-item"><h4>How quickly do you reply to queries?</h4><p>We aim to respond within 24 hours, Monday–Friday. Weekend messages are answered on Monday.</p></div>
+    <div class="faq-item"><h4>Can I submit a guest article?</h4><p>Yes — we welcome well‑researched, original pieces. Please send a brief pitch via the form or to our editorial email.</p></div>
+    <div class="faq-item"><h4>Do you offer gardening consultations?</h4><p>We occasionally offer deep‑dive consultations for subscribers. Contact us for availability.</p></div>
+  </section>
+
+  <!-- newsletter (same as original) -->
+  <div class="newsletter">
+    <div><h3>🌿 The Manor Letter</h3><p>Weekly insights, rarely published essays, and seasonal almanac.</p></div>
+    <div class="news-input">
+      <input type="email" placeholder="your email" />
+      <button>Subscribe</button>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div>© 2026 Crestora Thornfield Manor · gardening authority</div>
+    <div><a href="about.html">About</a> · <a href="#">Archive</a> · <a href="contact.html">Contact</a> · <a href="#">RSS</a></div>
+  </footer>
+
+</div>
+</body>
+</html>

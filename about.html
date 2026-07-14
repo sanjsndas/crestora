@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Crestora Thornfield Manor – our gardening philosophy, editorial team, and the deep knowledge we cultivate.">
+  <title>About · Crestora Thornfield Manor</title>
+  <!-- Font & minimal reset -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    /* ----- UNIQUE DESIGN SYSTEM: Crestora Thornfield Manor ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #faf7f2;
+      color: #1e2b2b;
+      font-family: 'Inter', sans-serif;
+      font-weight: 400;
+      line-height: 1.7;
+      letter-spacing: 0.01em;
+      padding: 0 1.5rem;
+    }
+
+    .container {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    /* typography – refined, editorial */
+    h1, h2, h3, h4, .logo, .nav-link, .hero-subhead {
+      font-family: 'Libre Baskerville', serif;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+
+    h1 {
+      font-size: 3.2rem;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      margin-top: 2.8rem;
+      margin-bottom: 1.2rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      border-bottom: 1px solid #ddd8cf;
+      padding-bottom: 0.4rem;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-top: 2rem;
+      margin-bottom: 0.8rem;
+    }
+
+    p {
+      margin-bottom: 1.25rem;
+      max-width: 75ch;
+    }
+
+    a {
+      color: #2a5e4b;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    a:hover {
+      color: #1a3d30;
+    }
+
+    /* header & nav */
+    .site-header {
+      padding: 2rem 0 1.5rem;
+      border-bottom: 1px solid #e3ddd3;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #1e3b33;
+    }
+    .logo span {
+      font-weight: 300;
+      color: #6e7d72;
+      font-size: 0.9rem;
+      margin-left: 0.5rem;
+      letter-spacing: 0.1em;
+      font-family: 'Inter', sans-serif;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .nav-links a {
+      color: #1e2b2b;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 0.3rem;
+    }
+    .nav-links a:hover {
+      border-bottom-color: #2a5e4b;
+      color: #1a3d30;
+    }
+
+    /* hero about */
+    .hero-about {
+      padding: 3rem 0 2rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    .hero-about h1 {
+      font-size: 3.4rem;
+      margin-bottom: 0.6rem;
+    }
+    .hero-about .sub {
+      font-size: 1.3rem;
+      font-weight: 300;
+      color: #3b4f47;
+      font-family: 'Libre Baskerville', serif;
+      font-style: italic;
+      margin-bottom: 1.2rem;
+    }
+    .hero-about p {
+      font-size: 1.1rem;
+      color: #2d3d38;
+      max-width: 90%;
+    }
+    .about-image {
+      background: #d8d2c6;
+      height: 220px;
+      border-radius: 24px;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120"><rect width="120" height="120" fill="%23b7b0a1"/><circle cx="60" cy="50" r="24" fill="%236d7d6d" opacity="0.7"/><path d="M30 80 L50 60 L70 70 L90 50 L100 70 L80 100 L50 100 L30 80" fill="%23958978" opacity="0.4"/><rect x="45" y="20" width="30" height="10" fill="%235f6b52" transform="rotate(15 60 25)"/></svg>');
+      background-size: cover;
+      background-blend-mode: overlay;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.04);
+    }
+
+    /* cards */
+    .card {
+      background: #fffffffa;
+      border-radius: 20px;
+      padding: 1.8rem 1.8rem 1.8rem;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.02);
+      transition: all 0.2s;
+      border: 1px solid #ece7df;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 32px rgba(0,0,0,0.04);
+      border-color: #cdc4b7;
+    }
+    .card .cat {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #6f7d72;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+    .card h3 {
+      font-family: 'Libre Baskerville', serif;
+      font-weight: 600;
+      font-size: 1.35rem;
+      margin-top: 0.1rem;
+      margin-bottom: 0.6rem;
+      line-height: 1.3;
+    }
+    .card p {
+      font-size: 0.95rem;
+      color: #2f403a;
+      margin-bottom: 0.8rem;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      margin: 2rem 0 1.5rem;
+    }
+
+    .list-block {
+      background: #f3efe9;
+      padding: 1.8rem 2rem;
+      border-radius: 24px;
+    }
+    .list-block h3 {
+      font-family: 'Libre Baskerville', serif;
+      font-weight: 600;
+      margin-top: 0;
+    }
+    .list-block ul {
+      list-style: none;
+      padding: 0;
+    }
+    .list-block li {
+      padding: 0.5rem 0;
+      border-bottom: 1px solid #e0d9ce;
+      font-weight: 400;
+    }
+    .list-block li:last-child {
+      border-bottom: 0;
+    }
+
+    .featured-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 2rem;
+      margin: 2rem 0 1.5rem;
+    }
+
+    .quote-block {
+      background: #e7e0d6;
+      padding: 2.5rem 2.5rem;
+      border-radius: 32px;
+      margin: 2.5rem 0;
+      font-family: 'Libre Baskerville', serif;
+      font-style: italic;
+      font-size: 1.6rem;
+      line-height: 1.4;
+      color: #1e2b2b;
+    }
+    .quote-block span {
+      display: block;
+      margin-top: 0.8rem;
+      font-style: normal;
+      font-size: 1rem;
+      font-family: 'Inter', sans-serif;
+      color: #3b4f47;
+    }
+
+    .resource-hub {
+      background: #e7e0d6;
+      padding: 2rem 2.5rem;
+      border-radius: 32px;
+      margin: 2.5rem 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .resource-hub h3 {
+      margin: 0;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 1.7rem;
+    }
+    .resource-hub .badge {
+      background: #1e3b33;
+      color: #f2efe8;
+      padding: 0.6rem 1.8rem;
+      border-radius: 60px;
+      font-weight: 500;
+    }
+
+    .footer {
+      border-top: 1px solid #ddd6cb;
+      padding: 2.5rem 0 2rem;
+      margin-top: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      color: #3b4f47;
+    }
+    .footer a {
+      color: #1e3b33;
+    }
+
+    @media (max-width: 900px) {
+      .hero-about { grid-template-columns: 1fr; gap: 1.5rem; }
+      .two-col { grid-template-columns: 1fr; }
+      .site-header { flex-direction: column; align-items: start; gap: 1rem; }
+      .nav-links { flex-wrap: wrap; gap: 1.2rem; }
+      h1 { font-size: 2.6rem; }
+    }
+    @media (max-width: 600px) {
+      body { padding: 0 0.8rem; }
+      .container { padding: 0 0.2rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- header (same as homepage for consistency) -->
+  <header class="site-header">
+    <div class="logo">Crestora<span>Thornfield Manor</span></div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html" style="border-bottom-color: #2a5e4b;">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="cookies.html">Cookies</a>
+    </nav>
+  </header>
+
+  <!-- about hero -->
+  <section class="hero-about">
+    <div class="hero-content">
+      <h1>Rooted in wisdom,<br>grown with care</h1>
+      <div class="sub">The story behind Crestora Thornfield Manor</div>
+      <p>We are a collective of horticulturists, soil ecologists, and garden historians who believe that growing food and beauty is an act of deep attention. Our work bridges the gap between traditional knowledge and modern ecological science, offering readers a place to cultivate both their gardens and their understanding.</p>
+      <div style="margin-top: 1.5rem; display: flex; gap: 1.2rem; flex-wrap: wrap;">
+        <span style="background: #eae4da; padding: 0.3rem 1.4rem; border-radius: 40px; font-weight: 500;">Founded 2018</span>
+        <span style="background: #eae4da; padding: 0.3rem 1.4rem; border-radius: 40px; font-weight: 500;">12 editorial staff</span>
+        <span style="background: #eae4da; padding: 0.3rem 1.4rem; border-radius: 40px; font-weight: 500;">500+ articles</span>
+      </div>
+    </div>
+    <div class="about-image" aria-label="Manor garden illustration"></div>
+  </section>
+
+  <!-- mission & values -->
+  <h2 class="section-title">✦ Our mission</h2>
+  <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2rem; margin: 1.5rem 0 2rem;">
+    <div class="card"><h3 style="font-family: 'Libre Baskerville', serif; font-size: 1.3rem;">📖 Deep knowledge</h3><p>We publish long‑form, research‑backed content that goes beyond surface‑level advice. Every piece is reviewed by at least two subject experts.</p></div>
+    <div class="card"><h3 style="font-family: 'Libre Baskerville', serif; font-size: 1.3rem;">🌱 Ecological integrity</h3><p>Our recommendations prioritise soil health, biodiversity, and low‑input methods that work in harmony with natural systems.</p></div>
+    <div class="card"><h3 style="font-family: 'Libre Baskerville', serif; font-size: 1.3rem;">🕰️ Timeless craft</h3><p>We honour traditional techniques while integrating modern science. Gardening is a conversation across generations.</p></div>
+  </div>
+
+  <!-- editorial team -->
+  <h2 class="section-title">✦ Editorial team</h2>
+  <div class="featured-grid">
+    <div class="card"><div class="cat">Editor-in-Chief</div><h3>Eleanor Thornfield</h3><p>Soil ecologist and author of <em>The Living Earth</em>. Eleanor guides the editorial vision with a focus on regenerative practices.</p></div>
+    <div class="card"><div class="cat">Senior Horticulturist</div><h3>James Creston</h3><p>Specialist in perennial food systems and heritage fruit varieties. James manages our trial gardens and propagation projects.</p></div>
+    <div class="card"><div class="cat">Research Director</div><h3>Dr. Mira Patel</h3><p>Plant pathologist and climate adaptation researcher. Mira ensures our content is scientifically robust and actionable.</p></div>
+  </div>
+
+  <!-- what we believe -->
+  <div class="quote-block">
+    “We don’t just grow plants; we cultivate curiosity, patience, and a deeper sense of place.”
+    <span>— from the Crestora Thornfield Manor manifesto</span>
+  </div>
+
+  <!-- our content pillars -->
+  <h2 class="section-title">✦ Content pillars</h2>
+  <div class="two-col">
+    <div class="list-block"><h3>🌿 Science & practice</h3><ul><li>Soil biology & fertility</li><li>Plant physiology</li><li>Ecological pest management</li><li>Climate‑resilient design</li></ul></div>
+    <div class="list-block"><h3>📜 Heritage & craft</h3><ul><li>Heirloom varieties</li><li>Traditional propagation</li><li>Garden history</li><li>Seed saving & exchange</li></ul></div>
+  </div>
+
+  <!-- resource hub (about version) -->
+  <div class="resource-hub">
+    <div><h3>📚 The Manor library</h3><p style="margin:0;">Curated guides, glossaries, and in‑depth case studies</p></div>
+    <span class="badge">49 resources</span>
+  </div>
+
+  <!-- ethics & transparency -->
+  <h2 class="section-title">✦ Ethics & transparency</h2>
+  <div style="background: #f3efe9; padding: 2rem 2.5rem; border-radius: 28px; margin-bottom: 2rem;">
+    <p style="max-width: 100%;"><strong>Independent, reader‑supported.</strong> We do not accept sponsored content or affiliate commissions that compromise our editorial integrity. Our reviews and recommendations are based solely on merit and field testing. We disclose all trial partnerships clearly.</p>
+    <p style="max-width: 100%; margin-bottom: 0;">Our work is funded by subscriptions, workshop fees, and the sale of our own seed collections. Every article is fact‑checked and updated regularly to reflect new research.</p>
+  </div>
+
+  <!-- join the community -->
+  <div style="background: #1e2b2b; color: #f2efe8; padding: 2.5rem 2.5rem; border-radius: 40px; margin: 2.5rem 0 2rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;">
+    <div><h3 style="font-family: 'Libre Baskerville', serif; font-weight: 600; font-size: 1.6rem; margin: 0;">🌿 Join the Manor</h3><p style="color: #c6d0c9; margin: 0.2rem 0 0;">Weekly letters, exclusive essays, and seasonal almanac.</p></div>
+    <div style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
+      <input type="email" placeholder="your email" style="padding: 0.8rem 1.5rem; border-radius: 60px; border: none; background: #f2efe8; color: #1e2b2b; min-width: 200px; font-size: 0.95rem;">
+      <button style="background: #c6b8a6; border: none; padding: 0.8rem 2rem; border-radius: 60px; font-weight: 600; color: #1e2b2b; cursor: pointer;">Subscribe</button>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div>© 2026 Crestora Thornfield Manor · gardening authority</div>
+    <div><a href="about.html">About</a> · <a href="#">Archive</a> · <a href="contact.html">Contact</a> · <a href="#">RSS</a></div>
+  </footer>
+
+</div>
+</body>
+</html>
